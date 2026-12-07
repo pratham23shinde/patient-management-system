@@ -1,0 +1,31 @@
+# Build output
+target/
+bin/
+build/
+dist/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Logs and temp files
+*.log
+*.log.*
+*.tmp
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.metadata/
+.settings/
+.classpath
+.project
+.factorypath
+
+# Node / Angular
+node_modules/
+.angular/
+
+# Secrets and local config
+.env
+*-local.properties
